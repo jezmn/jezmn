@@ -1,7 +1,7 @@
 # Jesus Abdiel Moreno
 
 <p align="justify">
-Backend & DevOps Engineer driven by a deep curiosity for how systems work at every level. I focus on infrastructure automation, containerization and production deployments, with a preference for minimalist and maintainable solutions. I actively contribute to open source and constantly look for better ways of doing things.
+DevOps & Software Engineer focused on Linux, networking and security, where I build APIs and maintainable infrastructure, harden servers, and automate deployments with Docker and CI/CD. I like minimalist solutions and publish my tools as open source.
 </p>
 
 ## Stack
