@@ -14,14 +14,13 @@ DevOps & Software Engineer focused on Linux, networking and security, where I bu
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A80030?style=flat&logo=debian&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-<br>
 ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat&logo=traefikproxy&logoColor=white)
+<br>
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
-<br>
 ![Kamal](https://img.shields.io/badge/Kamal-000000?style=flat&logo=ruby&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat&logo=opentofu&logoColor=black)
@@ -31,7 +30,6 @@ DevOps & Software Engineer focused on Linux, networking and security, where I bu
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white)
 ![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=flat&logo=hyprland&logoColor=white)
 ![KeePassXC](https://img.shields.io/badge/KeePassXC-6CC24A?style=flat&logo=keepassxc&logoColor=white)
-<br>
 ![kitty](https://img.shields.io/badge/kitty-000000?style=flat&logo=gnometerminal&logoColor=white)
 ![Starship](https://img.shields.io/badge/Starship-DD0B78?style=flat&logo=starship&logoColor=white)
 ![Zed](https://img.shields.io/badge/Zed-084CCF?style=flat&logo=zedindustries&logoColor=white)
