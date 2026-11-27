@@ -30,11 +30,9 @@ DevOps & Software Engineer focused on Linux, networking and security, where I bu
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white)
 ![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=flat&logo=hyprland&logoColor=white)
 ![KeePassXC](https://img.shields.io/badge/KeePassXC-6CC24A?style=flat&logo=keepassxc&logoColor=white)
-![kitty](https://img.shields.io/badge/kitty-000000?style=flat&logo=gnometerminal&logoColor=white)
-![Starship](https://img.shields.io/badge/Starship-DD0B78?style=flat&logo=starship&logoColor=white)
+![kitty](https://img.shields.io/badge/kitty-000000?style=flat&logo=kitty&logoColor=white)
 ![Zed](https://img.shields.io/badge/Zed-084CCF?style=flat&logo=zedindustries&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=flat&logo=opencode&logoColor=white)
-![SSH](https://img.shields.io/badge/SSH-000000?style=flat&logo=gnu-privacy-guard&logoColor=white)
 
 ## Currently learning
 
