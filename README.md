@@ -42,7 +42,7 @@ DevOps & Software Engineer focused on Linux, networking and security, where I bu
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ## Featured Projects
-- **[ansible-hardened-docker-host](https://github.com/jezmn/ansible-hardened-docker-host)** — Hardened Docker host from a fresh server, provisioned with Ansible.
+- **[ansible-hardened-docker-host](https://github.com/jezmn/ansible-hardened-docker-host)** – Hardened Docker host from a fresh server, provisioned with Ansible.
 - **[Agent-sandbox](https://github.com/jezmn/agent-sandbox)** – Filesystem Isolation for AI Coding Agents.
-- **[or-solver](https://github.com/jezmn/or-solver)** — Web-based Operations Research solver with interactive step-by-step solutions.
-- **[Quanty](https://github.com/jezmn/quanty)** — Interactive probability & statistics app with server-side Monte Carlo simulations.
+- **[or-solver](https://github.com/jezmn/or-solver)** – Web-based Operations Research solver with interactive step-by-step solutions.
+- **[Quanty](https://github.com/jezmn/quanty)** – Interactive probability & statistics app with server-side Monte Carlo simulations.
